@@ -8,10 +8,10 @@
    "id": "EMAIL.security",
    "name": "Screen email for scams and phishing",
    "definition": "Checks incoming mail for phishing, scams or spoofed senders.",
-   "count": 32,
+   "count": 33,
    "counts": {
     "instinct": 2,
-    "meta_muse": 29,
+    "meta_muse": 30,
     "grok_bot": 0,
     "manus_cue": 0,
     "chatgpt_dots": 1
@@ -37,10 +37,10 @@
    "id": "EMAIL.cleanup",
    "name": "Clean up and unsubscribe",
    "definition": "Bulk-deletes, archives, sorts into folders or unsubscribes to shrink the inbox.",
-   "count": 465,
+   "count": 473,
    "counts": {
     "instinct": 7,
-    "meta_muse": 413,
+    "meta_muse": 421,
     "grok_bot": 34,
     "manus_cue": 1,
     "chatgpt_dots": 10
@@ -66,10 +66,10 @@
    "id": "EMAIL.draft",
    "name": "Draft or send replies",
    "definition": "Writes, drafts, proofreads or sends emails and replies for the user.",
-   "count": 223,
+   "count": 227,
    "counts": {
     "instinct": 24,
-    "meta_muse": 137,
+    "meta_muse": 141,
     "grok_bot": 39,
     "manus_cue": 1,
     "chatgpt_dots": 22
@@ -182,10 +182,10 @@
    "id": "EMAIL.other",
    "name": "Other / unspecified email & inbox",
    "definition": "Post names this use case but no specific sub-job, or a sub-job seen in fewer than 3 posts.",
-   "count": 342,
+   "count": 344,
    "counts": {
     "instinct": 34,
-    "meta_muse": 264,
+    "meta_muse": 266,
     "grok_bot": 25,
     "manus_cue": 1,
     "chatgpt_dots": 18
@@ -356,10 +356,10 @@
    "id": "TRAVEL.flights",
    "name": "Book or find flights",
    "definition": "Searches for or books flights.",
-   "count": 156,
+   "count": 157,
    "counts": {
     "instinct": 47,
-    "meta_muse": 102,
+    "meta_muse": 103,
     "grok_bot": 4,
     "manus_cue": 0,
     "chatgpt_dots": 3
@@ -443,10 +443,10 @@
    "id": "TRAVEL.plan",
    "name": "Plan a trip itinerary",
    "definition": "Plans trips, itineraries, road trips or vacations.",
-   "count": 109,
+   "count": 111,
    "counts": {
     "instinct": 15,
-    "meta_muse": 82,
+    "meta_muse": 84,
     "grok_bot": 7,
     "manus_cue": 0,
     "chatgpt_dots": 5
@@ -472,13 +472,13 @@
    "id": "TRAVEL.other",
    "name": "Other / unspecified travel",
    "definition": "Post names this use case but no specific sub-job, or a sub-job seen in fewer than 3 posts.",
-   "count": 47,
+   "count": 48,
    "counts": {
     "instinct": 22,
     "meta_muse": 25,
     "grok_bot": 0,
     "manus_cue": 0,
-    "chatgpt_dots": 0
+    "chatgpt_dots": 1
    },
    "examples": [
     {
@@ -530,10 +530,10 @@
    "id": "SHOP.buy",
    "name": "Buy something end to end",
    "definition": "Completes a purchase and checkout on the user's behalf.",
-   "count": 146,
+   "count": 147,
    "counts": {
     "instinct": 30,
-    "meta_muse": 106,
+    "meta_muse": 107,
     "grok_bot": 3,
     "manus_cue": 0,
     "chatgpt_dots": 7
@@ -559,10 +559,10 @@
    "id": "SHOP.find",
    "name": "Find and pick a product",
    "definition": "Searches for and recommends a specific product to buy.",
-   "count": 74,
+   "count": 75,
    "counts": {
     "instinct": 9,
-    "meta_muse": 65,
+    "meta_muse": 66,
     "grok_bot": 0,
     "manus_cue": 0,
     "chatgpt_dots": 0
@@ -588,10 +588,10 @@
    "id": "SHOP.other",
    "name": "Other / unspecified shopping",
    "definition": "Post names this use case but no specific sub-job, or a sub-job seen in fewer than 3 posts.",
-   "count": 82,
+   "count": 84,
    "counts": {
     "instinct": 15,
-    "meta_muse": 67,
+    "meta_muse": 69,
     "grok_bot": 0,
     "manus_cue": 0,
     "chatgpt_dots": 0
@@ -617,10 +617,10 @@
    "id": "CS.refund",
    "name": "Get refunds and returns",
    "definition": "Requests refunds, returns or chargebacks from companies.",
-   "count": 69,
+   "count": 70,
    "counts": {
     "instinct": 16,
-    "meta_muse": 43,
+    "meta_muse": 44,
     "grok_bot": 9,
     "manus_cue": 0,
     "chatgpt_dots": 1
@@ -733,10 +733,10 @@
    "id": "RESEARCH.compare",
    "name": "Compare options and recommend",
    "definition": "Compares products, services or plans and recommends one.",
-   "count": 152,
+   "count": 156,
    "counts": {
     "instinct": 8,
-    "meta_muse": 128,
+    "meta_muse": 132,
     "grok_bot": 10,
     "manus_cue": 1,
     "chatgpt_dots": 5
@@ -762,10 +762,10 @@
    "id": "RESEARCH.deep",
    "name": "Deep research reports",
    "definition": "Researches a topic in depth and produces a report or analysis.",
-   "count": 55,
+   "count": 56,
    "counts": {
     "instinct": 2,
-    "meta_muse": 36,
+    "meta_muse": 37,
     "grok_bot": 10,
     "manus_cue": 2,
     "chatgpt_dots": 5
@@ -791,10 +791,10 @@
    "id": "RESEARCH.find",
    "name": "Find a specific thing or answer",
    "definition": "Looks up specific facts, places, people, prices or answers to questions.",
-   "count": 295,
+   "count": 297,
    "counts": {
     "instinct": 15,
-    "meta_muse": 217,
+    "meta_muse": 219,
     "grok_bot": 46,
     "manus_cue": 5,
     "chatgpt_dots": 12
@@ -994,10 +994,10 @@
    "id": "BIZ.other",
    "name": "Other / unspecified work & business tasks",
    "definition": "Post names this use case but no specific sub-job, or a sub-job seen in fewer than 3 posts.",
-   "count": 106,
+   "count": 109,
    "counts": {
     "instinct": 12,
-    "meta_muse": 77,
+    "meta_muse": 80,
     "grok_bot": 14,
     "manus_cue": 0,
     "chatgpt_dots": 3
@@ -1023,10 +1023,10 @@
    "id": "FIN.budget",
    "name": "Track spending and budget",
    "definition": "Categorizes transactions, tracks spending, builds budgets.",
-   "count": 175,
+   "count": 178,
    "counts": {
     "instinct": 7,
-    "meta_muse": 139,
+    "meta_muse": 142,
     "grok_bot": 27,
     "manus_cue": 0,
     "chatgpt_dots": 2
@@ -1052,10 +1052,10 @@
    "id": "FIN.pay",
    "name": "Pay bills and send payments",
    "definition": "Pays bills or makes payments and transfers.",
-   "count": 120,
+   "count": 121,
    "counts": {
     "instinct": 9,
-    "meta_muse": 103,
+    "meta_muse": 104,
     "grok_bot": 6,
     "manus_cue": 0,
     "chatgpt_dots": 2
@@ -1168,10 +1168,10 @@
    "id": "CAL.schedule",
    "name": "Schedule meetings with others",
    "definition": "Finds times and books or reschedules meetings with other people.",
-   "count": 231,
+   "count": 236,
    "counts": {
     "instinct": 14,
-    "meta_muse": 193,
+    "meta_muse": 198,
     "grok_bot": 12,
     "manus_cue": 0,
     "chatgpt_dots": 12
@@ -1197,10 +1197,10 @@
    "id": "CAL.add",
    "name": "Add events to the calendar",
    "definition": "Puts events from email, texts, schools or sports schedules onto the calendar.",
-   "count": 101,
+   "count": 102,
    "counts": {
     "instinct": 8,
-    "meta_muse": 79,
+    "meta_muse": 80,
     "grok_bot": 8,
     "manus_cue": 0,
     "chatgpt_dots": 6
@@ -1226,10 +1226,10 @@
    "id": "CAL.manage",
    "name": "Manage and organize the calendar",
    "definition": "Keeps the calendar organized, plans the day or week, time-blocks.",
-   "count": 204,
+   "count": 208,
    "counts": {
     "instinct": 5,
-    "meta_muse": 169,
+    "meta_muse": 173,
     "grok_bot": 23,
     "manus_cue": 0,
     "chatgpt_dots": 7
@@ -1255,10 +1255,10 @@
    "id": "CAL.other",
    "name": "Other / unspecified calendar & scheduling",
    "definition": "Post names this use case but no specific sub-job, or a sub-job seen in fewer than 3 posts.",
-   "count": 48,
+   "count": 51,
    "counts": {
     "instinct": 8,
-    "meta_muse": 39,
+    "meta_muse": 42,
     "grok_bot": 1,
     "manus_cue": 0,
     "chatgpt_dots": 0
@@ -1284,10 +1284,10 @@
    "id": "CONTENT.video",
    "name": "Make or edit video",
    "definition": "Creates or edits videos, clips, reels or overlays.",
-   "count": 148,
+   "count": 150,
    "counts": {
     "instinct": 7,
-    "meta_muse": 103,
+    "meta_muse": 105,
     "grok_bot": 32,
     "manus_cue": 0,
     "chatgpt_dots": 6
@@ -1371,10 +1371,10 @@
    "id": "CONTENT.writing",
    "name": "Write long-form content",
    "definition": "Writes articles, blogs, books, scripts or copy.",
-   "count": 59,
+   "count": 60,
    "counts": {
     "instinct": 0,
-    "meta_muse": 46,
+    "meta_muse": 47,
     "grok_bot": 7,
     "manus_cue": 3,
     "chatgpt_dots": 3
@@ -1429,13 +1429,13 @@
    "id": "FAMILY.school",
    "name": "Kids' school and activities",
    "definition": "School emails, grades, homework, sports and activity schedules for kids.",
-   "count": 64,
+   "count": 65,
    "counts": {
     "instinct": 8,
     "meta_muse": 50,
     "grok_bot": 4,
     "manus_cue": 0,
-    "chatgpt_dots": 2
+    "chatgpt_dots": 3
    },
    "examples": [
     {
@@ -1458,10 +1458,10 @@
    "id": "FAMILY.parents",
    "name": "Help aging parents or relatives",
    "definition": "Tasks done for parents, grandparents or other relatives.",
-   "count": 24,
+   "count": 25,
    "counts": {
     "instinct": 4,
-    "meta_muse": 18,
+    "meta_muse": 19,
     "grok_bot": 2,
     "manus_cue": 0,
     "chatgpt_dots": 0
@@ -1516,10 +1516,10 @@
    "id": "FAMILY.kids",
    "name": "Other tasks for kids",
    "definition": "Other tasks done for children (gifts, birthdays, care).",
-   "count": 48,
+   "count": 49,
    "counts": {
     "instinct": 4,
-    "meta_muse": 38,
+    "meta_muse": 39,
     "grok_bot": 4,
     "manus_cue": 0,
     "chatgpt_dots": 2
@@ -1748,10 +1748,10 @@
    "id": "EVENT.tickets",
    "name": "Buy event tickets",
    "definition": "Buys or finds tickets for concerts, sports or shows.",
-   "count": 41,
+   "count": 42,
    "counts": {
     "instinct": 11,
-    "meta_muse": 29,
+    "meta_muse": 30,
     "grok_bot": 1,
     "manus_cue": 0,
     "chatgpt_dots": 0
@@ -1835,13 +1835,13 @@
    "id": "HOBBY.cook",
    "name": "Cooking and meal planning",
    "definition": "Recipes, meal plans and cooking help.",
-   "count": 55,
+   "count": 56,
    "counts": {
     "instinct": 1,
     "meta_muse": 53,
     "grok_bot": 1,
     "manus_cue": 0,
-    "chatgpt_dots": 0
+    "chatgpt_dots": 1
    },
    "examples": [
     {
@@ -1893,10 +1893,10 @@
    "id": "HOBBY.creative",
    "name": "Creative projects",
    "definition": "Music, art, writing, crafts and other creative projects.",
-   "count": 81,
+   "count": 82,
    "counts": {
     "instinct": 2,
-    "meta_muse": 54,
+    "meta_muse": 55,
     "grok_bot": 6,
     "manus_cue": 18,
     "chatgpt_dots": 1
@@ -2009,10 +2009,10 @@
    "id": "MON.stock",
    "name": "Watch availability and stock",
    "definition": "Watches for restocks, open reservations, appointments or tickets.",
-   "count": 23,
+   "count": 24,
    "counts": {
     "instinct": 4,
-    "meta_muse": 16,
+    "meta_muse": 17,
     "grok_bot": 1,
     "manus_cue": 0,
     "chatgpt_dots": 2
@@ -2125,10 +2125,10 @@
    "id": "REM.deadline",
    "name": "Track deadlines and bills due",
    "definition": "Watches due dates, deadlines, renewals and expiring items.",
-   "count": 156,
+   "count": 157,
    "counts": {
     "instinct": 3,
-    "meta_muse": 147,
+    "meta_muse": 148,
     "grok_bot": 3,
     "manus_cue": 0,
     "chatgpt_dots": 3
@@ -2154,10 +2154,10 @@
    "id": "REM.remind",
    "name": "Set reminders and to-dos",
    "definition": "Sets reminders and keeps the to-do list.",
-   "count": 479,
+   "count": 484,
    "counts": {
     "instinct": 7,
-    "meta_muse": 428,
+    "meta_muse": 433,
     "grok_bot": 28,
     "manus_cue": 0,
     "chatgpt_dots": 16
@@ -2241,13 +2241,13 @@
    "id": "BRIEF.news",
    "name": "News and topic digests",
    "definition": "Digests of news, newsletters, markets or topics the user follows.",
-   "count": 32,
+   "count": 33,
    "counts": {
     "instinct": 2,
     "meta_muse": 21,
     "grok_bot": 8,
     "manus_cue": 0,
-    "chatgpt_dots": 1
+    "chatgpt_dots": 2
    },
    "examples": [
     {
@@ -2299,10 +2299,10 @@
    "id": "BRIEF.other",
    "name": "Other / unspecified briefings & meeting prep",
    "definition": "Post names this use case but no specific sub-job, or a sub-job seen in fewer than 3 posts.",
-   "count": 33,
+   "count": 34,
    "counts": {
     "instinct": 6,
-    "meta_muse": 23,
+    "meta_muse": 24,
     "grok_bot": 1,
     "manus_cue": 0,
     "chatgpt_dots": 3
@@ -2386,10 +2386,10 @@
    "id": "FOOD.grocery",
    "name": "Order groceries",
    "definition": "Orders groceries from Instacart, Walmart, Costco and similar.",
-   "count": 54,
+   "count": 55,
    "counts": {
     "instinct": 1,
-    "meta_muse": 47,
+    "meta_muse": 48,
     "grok_bot": 2,
     "manus_cue": 0,
     "chatgpt_dots": 4
@@ -2444,10 +2444,10 @@
    "id": "FOOD.other",
    "name": "Other / unspecified groceries & food ordering",
    "definition": "Post names this use case but no specific sub-job, or a sub-job seen in fewer than 3 posts.",
-   "count": 47,
+   "count": 48,
    "counts": {
     "instinct": 10,
-    "meta_muse": 35,
+    "meta_muse": 36,
     "grok_bot": 2,
     "manus_cue": 0,
     "chatgpt_dots": 0
@@ -2589,10 +2589,10 @@
    "id": "HEALTH.records",
    "name": "Medical records and insurance",
    "definition": "Medical records, bills, insurance claims and prescriptions.",
-   "count": 53,
+   "count": 54,
    "counts": {
     "instinct": 0,
-    "meta_muse": 48,
+    "meta_muse": 49,
     "grok_bot": 5,
     "manus_cue": 0,
     "chatgpt_dots": 0
@@ -2676,10 +2676,10 @@
    "id": "FORMS.gov",
    "name": "Government and civic paperwork",
    "definition": "DMV, passports, visas, permits, benefits and other government forms.",
-   "count": 39,
+   "count": 40,
    "counts": {
     "instinct": 9,
-    "meta_muse": 25,
+    "meta_muse": 26,
     "grok_bot": 4,
     "manus_cue": 0,
     "chatgpt_dots": 1
@@ -2763,10 +2763,10 @@
    "id": "JOBS.apply",
    "name": "Apply to jobs",
    "definition": "Fills and submits job applications.",
-   "count": 65,
+   "count": 69,
    "counts": {
     "instinct": 4,
-    "meta_muse": 54,
+    "meta_muse": 58,
     "grok_bot": 3,
     "manus_cue": 0,
     "chatgpt_dots": 4
@@ -2821,10 +2821,10 @@
    "id": "JOBS.other",
    "name": "Other / unspecified job search",
    "definition": "Post names this use case but no specific sub-job, or a sub-job seen in fewer than 3 posts.",
-   "count": 17,
+   "count": 18,
    "counts": {
     "instinct": 1,
-    "meta_muse": 14,
+    "meta_muse": 15,
     "grok_bot": 2,
     "manus_cue": 0,
     "chatgpt_dots": 0
