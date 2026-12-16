@@ -1,0 +1,579 @@
+{
+ "date": "2026-12-16",
+ "cumulative": true,
+ "basis": "collected",
+ "totals": {
+  "all": {
+   "posts": 7225,
+   "use_case_posts": 5004
+  },
+  "instinct": {
+   "posts": 748,
+   "use_case_posts": 494
+  },
+  "meta_muse": {
+   "posts": 4557,
+   "use_case_posts": 3567
+  },
+  "grok_bot": {
+   "posts": 1003,
+   "use_case_posts": 536
+  },
+  "manus_cue": {
+   "posts": 211,
+   "use_case_posts": 66
+  },
+  "chatgpt_dots": {
+   "posts": 706,
+   "use_case_posts": 341
+  }
+ },
+ "top15": {
+  "instinct": [
+   {
+    "code": "TRAVEL",
+    "label": "Travel",
+    "count": 99,
+    "share": 0.2004
+   },
+   {
+    "code": "EMAIL",
+    "label": "Email & inbox",
+    "count": 87,
+    "share": 0.1761
+   },
+   {
+    "code": "SHOP",
+    "label": "Shopping",
+    "count": 58,
+    "share": 0.1174
+   },
+   {
+    "code": "MONEY",
+    "label": "Saving money on bills & subscriptions",
+    "count": 54,
+    "share": 0.1093
+   },
+   {
+    "code": "COORD",
+    "label": "Coordinating with people",
+    "count": 45,
+    "share": 0.0911
+   },
+   {
+    "code": "RESEARCH",
+    "label": "Research & recommendations",
+    "count": 44,
+    "share": 0.0891
+   },
+   {
+    "code": "CS",
+    "label": "Customer service & refunds",
+    "count": 42,
+    "share": 0.085
+   },
+   {
+    "code": "BIZ",
+    "label": "Work & business tasks",
+    "count": 38,
+    "share": 0.0769
+   },
+   {
+    "code": "CAL",
+    "label": "Calendar & scheduling",
+    "count": 35,
+    "share": 0.0709
+   },
+   {
+    "code": "EVENT",
+    "label": "Events & tickets",
+    "count": 34,
+    "share": 0.0688
+   },
+   {
+    "code": "DOCS",
+    "label": "Documents & notes",
+    "count": 31,
+    "share": 0.0628
+   },
+   {
+    "code": "FAMILY",
+    "label": "Family & kids",
+    "count": 28,
+    "share": 0.0567
+   },
+   {
+    "code": "MON",
+    "label": "Price & availability alerts",
+    "count": 28,
+    "share": 0.0567
+   },
+   {
+    "code": "REST",
+    "label": "Restaurant reservations",
+    "count": 27,
+    "share": 0.0547
+   },
+   {
+    "code": "FIN",
+    "label": "Personal finance & payments",
+    "count": 26,
+    "share": 0.0526
+   }
+  ],
+  "meta_muse": [
+   {
+    "code": "EMAIL",
+    "label": "Email & inbox",
+    "count": 1108,
+    "share": 0.3106
+   },
+   {
+    "code": "REM",
+    "label": "Reminders & follow-ups",
+    "count": 635,
+    "share": 0.178
+   },
+   {
+    "code": "CAL",
+    "label": "Calendar & scheduling",
+    "count": 504,
+    "share": 0.1413
+   },
+   {
+    "code": "RESEARCH",
+    "label": "Research & recommendations",
+    "count": 452,
+    "share": 0.1267
+   },
+   {
+    "code": "CONTENT",
+    "label": "Content & social media",
+    "count": 391,
+    "share": 0.1096
+   },
+   {
+    "code": "FIN",
+    "label": "Personal finance & payments",
+    "count": 365,
+    "share": 0.1023
+   },
+   {
+    "code": "BIZ",
+    "label": "Work & business tasks",
+    "count": 359,
+    "share": 0.1006
+   },
+   {
+    "code": "SHOP",
+    "label": "Shopping",
+    "count": 349,
+    "share": 0.0978
+   },
+   {
+    "code": "MONEY",
+    "label": "Saving money on bills & subscriptions",
+    "count": 338,
+    "share": 0.0948
+   },
+   {
+    "code": "CODE",
+    "label": "Building apps & code",
+    "count": 253,
+    "share": 0.0709
+   },
+   {
+    "code": "DOCS",
+    "label": "Documents & notes",
+    "count": 252,
+    "share": 0.0706
+   },
+   {
+    "code": "TRAVEL",
+    "label": "Travel",
+    "count": 252,
+    "share": 0.0706
+   },
+   {
+    "code": "HOBBY",
+    "label": "Hobbies & entertainment",
+    "count": 223,
+    "share": 0.0625
+   },
+   {
+    "code": "HEALTH",
+    "label": "Health admin",
+    "count": 188,
+    "share": 0.0527
+   },
+   {
+    "code": "BRIEF",
+    "label": "Briefings & meeting prep",
+    "count": 183,
+    "share": 0.0513
+   }
+  ],
+  "grok_bot": [
+   {
+    "code": "CODE",
+    "label": "Building apps & code",
+    "count": 143,
+    "share": 0.2668
+   },
+   {
+    "code": "BIZ",
+    "label": "Work & business tasks",
+    "count": 139,
+    "share": 0.2593
+   },
+   {
+    "code": "EMAIL",
+    "label": "Email & inbox",
+    "count": 131,
+    "share": 0.2444
+   },
+   {
+    "code": "CONTENT",
+    "label": "Content & social media",
+    "count": 81,
+    "share": 0.1511
+   },
+   {
+    "code": "RESEARCH",
+    "label": "Research & recommendations",
+    "count": 78,
+    "share": 0.1455
+   },
+   {
+    "code": "FIN",
+    "label": "Personal finance & payments",
+    "count": 66,
+    "share": 0.1231
+   },
+   {
+    "code": "CAL",
+    "label": "Calendar & scheduling",
+    "count": 45,
+    "share": 0.084
+   },
+   {
+    "code": "DOCS",
+    "label": "Documents & notes",
+    "count": 43,
+    "share": 0.0802
+   },
+   {
+    "code": "REM",
+    "label": "Reminders & follow-ups",
+    "count": 39,
+    "share": 0.0728
+   },
+   {
+    "code": "BRIEF",
+    "label": "Briefings & meeting prep",
+    "count": 37,
+    "share": 0.069
+   },
+   {
+    "code": "HOBBY",
+    "label": "Hobbies & entertainment",
+    "count": 25,
+    "share": 0.0466
+   },
+   {
+    "code": "HOME",
+    "label": "Home & utilities",
+    "count": 24,
+    "share": 0.0448
+   },
+   {
+    "code": "COORD",
+    "label": "Coordinating with people",
+    "count": 20,
+    "share": 0.0373
+   },
+   {
+    "code": "HEALTH",
+    "label": "Health admin",
+    "count": 16,
+    "share": 0.0299
+   },
+   {
+    "code": "TRAVEL",
+    "label": "Travel",
+    "count": 16,
+    "share": 0.0299
+   }
+  ],
+  "manus_cue": [
+   {
+    "code": "HOBBY",
+    "label": "Hobbies & entertainment",
+    "count": 29,
+    "share": 0.4394
+   },
+   {
+    "code": "RESEARCH",
+    "label": "Research & recommendations",
+    "count": 10,
+    "share": 0.1515
+   },
+   {
+    "code": "CODE",
+    "label": "Building apps & code",
+    "count": 9,
+    "share": 0.1364
+   },
+   {
+    "code": "CONTENT",
+    "label": "Content & social media",
+    "count": 9,
+    "share": 0.1364
+   },
+   {
+    "code": "BIZ",
+    "label": "Work & business tasks",
+    "count": 5,
+    "share": 0.0758
+   },
+   {
+    "code": "COORD",
+    "label": "Coordinating with people",
+    "count": 4,
+    "share": 0.0606
+   },
+   {
+    "code": "EMAIL",
+    "label": "Email & inbox",
+    "count": 4,
+    "share": 0.0606
+   },
+   {
+    "code": "DOCS",
+    "label": "Documents & notes",
+    "count": 3,
+    "share": 0.0455
+   },
+   {
+    "code": "APPT",
+    "label": "Appointments & local services",
+    "count": 1,
+    "share": 0.0152
+   },
+   {
+    "code": "BRIEF",
+    "label": "Briefings & meeting prep",
+    "count": 1,
+    "share": 0.0152
+   },
+   {
+    "code": "FIN",
+    "label": "Personal finance & payments",
+    "count": 1,
+    "share": 0.0152
+   },
+   {
+    "code": "HEALTH",
+    "label": "Health admin",
+    "count": 1,
+    "share": 0.0152
+   },
+   {
+    "code": "MONEY",
+    "label": "Saving money on bills & subscriptions",
+    "count": 1,
+    "share": 0.0152
+   },
+   {
+    "code": "REST",
+    "label": "Restaurant reservations",
+    "count": 1,
+    "share": 0.0152
+   }
+  ],
+  "chatgpt_dots": [
+   {
+    "code": "CODE",
+    "label": "Building apps & code",
+    "count": 125,
+    "share": 0.3666
+   },
+   {
+    "code": "EMAIL",
+    "label": "Email & inbox",
+    "count": 73,
+    "share": 0.2141
+   },
+   {
+    "code": "BIZ",
+    "label": "Work & business tasks",
+    "count": 65,
+    "share": 0.1906
+   },
+   {
+    "code": "DOCS",
+    "label": "Documents & notes",
+    "count": 39,
+    "share": 0.1144
+   },
+   {
+    "code": "COORD",
+    "label": "Coordinating with people",
+    "count": 29,
+    "share": 0.085
+   },
+   {
+    "code": "REM",
+    "label": "Reminders & follow-ups",
+    "count": 29,
+    "share": 0.085
+   },
+   {
+    "code": "CAL",
+    "label": "Calendar & scheduling",
+    "count": 25,
+    "share": 0.0733
+   },
+   {
+    "code": "RESEARCH",
+    "label": "Research & recommendations",
+    "count": 22,
+    "share": 0.0645
+   },
+   {
+    "code": "CONTENT",
+    "label": "Content & social media",
+    "count": 18,
+    "share": 0.0528
+   },
+   {
+    "code": "BRIEF",
+    "label": "Briefings & meeting prep",
+    "count": 16,
+    "share": 0.0469
+   },
+   {
+    "code": "TRAVEL",
+    "label": "Travel",
+    "count": 15,
+    "share": 0.044
+   },
+   {
+    "code": "SHOP",
+    "label": "Shopping",
+    "count": 12,
+    "share": 0.0352
+   },
+   {
+    "code": "FIN",
+    "label": "Personal finance & payments",
+    "count": 9,
+    "share": 0.0264
+   },
+   {
+    "code": "FAMILY",
+    "label": "Family & kids",
+    "count": 8,
+    "share": 0.0235
+   },
+   {
+    "code": "HOBBY",
+    "label": "Hobbies & entertainment",
+    "count": 8,
+    "share": 0.0235
+   }
+  ],
+  "all": [
+   {
+    "code": "EMAIL",
+    "label": "Email & inbox",
+    "count": 1403,
+    "share": 0.2804
+   },
+   {
+    "code": "REM",
+    "label": "Reminders & follow-ups",
+    "count": 729,
+    "share": 0.1457
+   },
+   {
+    "code": "CAL",
+    "label": "Calendar & scheduling",
+    "count": 609,
+    "share": 0.1217
+   },
+   {
+    "code": "BIZ",
+    "label": "Work & business tasks",
+    "count": 606,
+    "share": 0.1211
+   },
+   {
+    "code": "RESEARCH",
+    "label": "Research & recommendations",
+    "count": 606,
+    "share": 0.1211
+   },
+   {
+    "code": "CODE",
+    "label": "Building apps & code",
+    "count": 548,
+    "share": 0.1095
+   },
+   {
+    "code": "CONTENT",
+    "label": "Content & social media",
+    "count": 521,
+    "share": 0.1041
+   },
+   {
+    "code": "FIN",
+    "label": "Personal finance & payments",
+    "count": 467,
+    "share": 0.0933
+   },
+   {
+    "code": "SHOP",
+    "label": "Shopping",
+    "count": 433,
+    "share": 0.0865
+   },
+   {
+    "code": "MONEY",
+    "label": "Saving money on bills & subscriptions",
+    "count": 412,
+    "share": 0.0823
+   },
+   {
+    "code": "TRAVEL",
+    "label": "Travel",
+    "count": 382,
+    "share": 0.0763
+   },
+   {
+    "code": "DOCS",
+    "label": "Documents & notes",
+    "count": 368,
+    "share": 0.0735
+   },
+   {
+    "code": "HOBBY",
+    "label": "Hobbies & entertainment",
+    "count": 306,
+    "share": 0.0612
+   },
+   {
+    "code": "BRIEF",
+    "label": "Briefings & meeting prep",
+    "count": 257,
+    "share": 0.0514
+   },
+   {
+    "code": "FAMILY",
+    "label": "Family & kids",
+    "count": 233,
+    "share": 0.0466
+   }
+  ]
+ }
+}
