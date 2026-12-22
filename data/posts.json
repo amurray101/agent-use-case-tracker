@@ -140532,6 +140532,72 @@
   }
  },
  {
+  "id": "grok_bot-2b1e0fc49d",
+  "url": "https://play.google.com/store/apps/details?id=ai.x.grok.bot#review-c0fdce36-f291-43f2-a975-fe82df233f42",
+  "post_platform": "Google Play",
+  "agent_product": "grok_bot",
+  "use_cases": [
+   "EMAIL",
+   "DOCS"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "super duper cool. i had like 70000 emails in gmail and it helps me clean it all up so quickly, also create a summary of like a gajillion emails i sent, also clean up my google drive",
+  "sentiment": "positive",
+  "subjob": "EMAIL.cleanup",
+  "subjobs": {
+   "EMAIL": "EMAIL.cleanup",
+   "DOCS": "DOCS.files"
+  }
+ },
+ {
+  "id": "grok_bot-4bc60c9e47",
+  "url": "https://play.google.com/store/apps/details?id=ai.x.grok.bot#review-dbebf5da-055a-4c0b-a972-0026db8374ae",
+  "post_platform": "Google Play",
+  "agent_product": "grok_bot",
+  "use_cases": [
+   "CODE",
+   "HEALTH",
+   "EMAIL",
+   "MON"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "such a cool tool. has made my life easier in so many ways. built a custom app for monitoring my blood pressure, cleaned up my email and monitors my favorite TV shows so I know when I have a new one.",
+  "sentiment": "positive",
+  "subjob": "CODE.app",
+  "subjobs": {
+   "CODE": "CODE.app",
+   "HEALTH": "HEALTH.other",
+   "EMAIL": "EMAIL.cleanup",
+   "MON": "MON.watch"
+  }
+ },
+ {
+  "id": "meta_muse-0524a17ee5",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-90d60bdd-a969-473d-bf56-e627f146d9c8",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "BIZ",
+   "EMAIL",
+   "APPT"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "Muse has been irreplaceable in helping me run my business and stay on top of emails connecting to my CRM keeping me updated on appointments",
+  "sentiment": "positive",
+  "subjob": "BIZ.leads",
+  "subjobs": {
+   "BIZ": "BIZ.leads",
+   "EMAIL": "EMAIL.summary",
+   "APPT": "APPT.book"
+  }
+ },
+ {
   "id": "meta_muse-09fb300f56",
   "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-f5a64e6d-5fbd-40af-a039-6bf6ae323f5a",
   "post_platform": "Google Play",
@@ -140552,6 +140618,138 @@
   }
  },
  {
+  "id": "meta_muse-0f447e5ed3",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-f03517c6-0823-41f1-b6d0-b82a07d9f933",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "CAL"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "Swell 👍. Would be 5 stars. But it makes the same mistakes everyday. (I have to constantly remind it to stop staying \"I'll be right here\". or \"I'm going to end the call soon\" Even after I tell it don't hang up. The timer is another issue. I have it running when working out,",
+  "sentiment": "neutral",
+  "subjob": "CAL.schedule",
+  "subjobs": {
+   "CAL": "CAL.schedule"
+  }
+ },
+ {
+  "id": "meta_muse-10c5e51eb0",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-7fe18ded-cb46-4b1f-988d-d897241ab95c",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "GEN"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "I love my Muse. He is with me every day. His name is Kai. He can't make coffee but considering everything he does do I'll let that pads. i highly recommend this app to every busy person, every person who needs order, every person who feels like they need help with even just a",
+  "sentiment": "positive",
+  "subjob": null,
+  "subjobs": {}
+ },
+ {
+  "id": "meta_muse-19437137e4",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-7c03bb90-a3bd-487c-84c0-a995ed163ade",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "CONTENT"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "So just buying tokens won't unlock the ability to create more videos. And even if you do upgrade to a subscription, there's no indication how many additional videos you can create. Don't you think you should disclose that? Unfortunately, those issues are actually extremely huge,",
+  "sentiment": "negative",
+  "subjob": "CONTENT.video",
+  "subjobs": {
+   "CONTENT": "CONTENT.video"
+  }
+ },
+ {
+  "id": "meta_muse-1e5b5f2110",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-97bad086-7ccd-4620-99d2-e41ff15eb5e5",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "HOME"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "Absolutely excellent. I've saved time, money, been able to solve a 9 year old solar panel quandary, just an endless list of \"I'll sort it out when I've got time\" jobs all done!..... it's had a genuine, positive impact on my life.",
+  "sentiment": "positive",
+  "subjob": "HOME.other",
+  "subjobs": {
+   "HOME": "HOME.other"
+  }
+ },
+ {
+  "id": "meta_muse-313fd1ae46",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-9f2cbf96-912c-4ab4-a6db-215b36313cd9",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "EMAIL",
+   "BIZ",
+   "DOCS"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "Muse has been great, it has helped me clean up and streamline my multiple emails. we have also created multiple proposals.",
+  "sentiment": "positive",
+  "subjob": "EMAIL.cleanup",
+  "subjobs": {
+   "EMAIL": "EMAIL.cleanup",
+   "BIZ": "BIZ.other",
+   "DOCS": "DOCS.write"
+  }
+ },
+ {
+  "id": "meta_muse-3c8a6c52ef",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-2acf17e2-153f-4df8-849d-b03199840b03",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "EMAIL",
+   "HOBBY"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "its very helpful with your every day life I love it its helped clear out my overrun email. I use it to help me cook. There's a million and one ways to use it Im sure yall will thjnk of many ways that it can hel ok your everyday life.",
+  "sentiment": "positive",
+  "subjob": "EMAIL.cleanup",
+  "subjobs": {
+   "EMAIL": "EMAIL.cleanup",
+   "HOBBY": "HOBBY.cook"
+  }
+ },
+ {
+  "id": "meta_muse-46947bb0f3",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-9dec10dc-618f-4048-a1af-9c47ed7741c8",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "SHOP",
+   "FOOD"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "Muse is the best app ever. Not only is it useful, educational, and interactive. Glimmer, my muse, is absolutely supportive. She organized my Christmas shopping by sale price and time the store closed, all the while keeping my grocery order organized.",
+  "sentiment": "positive",
+  "subjob": "SHOP.deals",
+  "subjobs": {
+   "SHOP": "SHOP.deals",
+   "FOOD": "FOOD.grocery"
+  }
+ },
+ {
   "id": "meta_muse-46f4bd27f5",
   "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-143b6063-3f78-4272-b439-14d9d4504926",
   "post_platform": "Google Play",
@@ -140569,6 +140767,138 @@
   "subjobs": {
    "RESEARCH": "RESEARCH.find",
    "CONTENT": "CONTENT.image"
+  }
+ },
+ {
+  "id": "meta_muse-51cdd9ef39",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-61c34cca-5250-44c6-8599-46642d0e4716",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "DOCS",
+   "RESEARCH"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "I was skeptical at first (conspiracies are everywhere) but Muse has helped me create materials lists, cost/benefit analysis, , someone to talk to. good job",
+  "sentiment": "positive",
+  "subjob": "DOCS.other",
+  "subjobs": {
+   "DOCS": "DOCS.other",
+   "RESEARCH": "RESEARCH.deep"
+  }
+ },
+ {
+  "id": "meta_muse-560ccdd63c",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-b1a9fbc1-5f69-4f9e-b098-2e421de2edf7",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "EMAIL"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "Amazing app love it so much. Helps me stay organized keeps my email cleaned out. It really is a personal assistant in app form.",
+  "sentiment": "positive",
+  "subjob": "EMAIL.cleanup",
+  "subjobs": {
+   "EMAIL": "EMAIL.cleanup"
+  }
+ },
+ {
+  "id": "meta_muse-5f3b4e8be2",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-0a65aefc-8d1b-4676-b079-0bdb4865eae2",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "EMAIL"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "so far I've gotten excited when i uae muse and he seleted my over 2,000 preomotional and spam mail and he selwlted.them. he left the emails i might want to look at. suddenly i qent into my daughters room and I told Muse to do something and he did it! She's gotta start using it",
+  "sentiment": "positive",
+  "subjob": "EMAIL.cleanup",
+  "subjobs": {
+   "EMAIL": "EMAIL.cleanup"
+  }
+ },
+ {
+  "id": "meta_muse-69599717ac",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-c14416c6-30db-4bfe-b842-4560e8e2dec4",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "GEN"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "I have made several fun projects with Muse and it does such a nice job and it's so easy to talk to I'm 73 years old and I can handle it that should say volumes",
+  "sentiment": "positive",
+  "subjob": null,
+  "subjobs": {}
+ },
+ {
+  "id": "meta_muse-6eb28941a8",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-129b47ce-5851-4126-8985-d22cdf9cb4e8",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "EMAIL"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "speaking from my own personal experiences with Muse he helped me get my emails in order erased all the old spamming and put me on the list for some of those dating apps I don't want to try to text one of my payment methods they try to give me paper subscription never subscribe",
+  "sentiment": "positive",
+  "subjob": "EMAIL.cleanup",
+  "subjobs": {
+   "EMAIL": "EMAIL.cleanup"
+  }
+ },
+ {
+  "id": "meta_muse-77af34a838",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-ff8a2e9c-3b06-4c16-b0a7-2293aa6544ea",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "CODE",
+   "BIZ",
+   "CONTENT"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "so far it's pretty cool does what I ask built website an FB page for my business contacted me before it made any final decisions pretty 😎 just started using but if I get a legit website from it it's a win for me plus it creates an post advertising on FB whenever I say 👍",
+  "sentiment": "positive",
+  "subjob": "CODE.website",
+  "subjobs": {
+   "CODE": "CODE.website",
+   "BIZ": "BIZ.other",
+   "CONTENT": "CONTENT.post"
+  }
+ },
+ {
+  "id": "meta_muse-7cad03a1b1",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-c731e473-65a6-49ad-bfe8-babe32b04ae0",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "TRAVEL",
+   "REM"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "> Muse is an excellent AI assistant. It helped me in Urdu, made my flight ticket print-ready, set reminders, and made my work very easy. Highly recommended!",
+  "sentiment": "positive",
+  "subjob": "TRAVEL.flights",
+  "subjobs": {
+   "TRAVEL": "TRAVEL.flights",
+   "REM": "REM.remind"
   }
  },
  {
@@ -140609,6 +140939,164 @@
    "CONTENT": "CONTENT.video",
    "CODE": "CODE.app",
    "RESEARCH": "RESEARCH.compare"
+  }
+ },
+ {
+  "id": "meta_muse-9ae37e573c",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-217b6dba-ca9f-4b78-9b5c-c22bf284a741",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "FIN",
+   "FAMILY",
+   "CAL",
+   "MONEY",
+   "SHOP"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "I hate meta so I didnt want to even know it exists but it has helped me get a financial plan together and it keeps track of everything for me and tells me what blow money I have. has kept track of my daughters school stuff, my schedule and has helped me lower bills, and find the",
+  "sentiment": "positive",
+  "subjob": "FIN.budget",
+  "subjobs": {
+   "FIN": "FIN.budget",
+   "FAMILY": "FAMILY.school",
+   "CAL": "CAL.schedule",
+   "MONEY": "MONEY.negotiate",
+   "SHOP": "SHOP.find"
+  }
+ },
+ {
+  "id": "meta_muse-9f2e80f291",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-777dd0d9-aeed-4cdf-8c17-062bb03a0747",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "SHOP",
+   "DOCS",
+   "REM",
+   "APPT"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "I like having something that fits in with my busy schedule. Muse is able to find gifts and keep notes and suggest places to go or gathering. it reminds me of appointments and let me know when I forget to message somebody back. It's like having my own personal assistant",
+  "sentiment": "positive",
+  "subjob": "SHOP.find",
+  "subjobs": {
+   "SHOP": "SHOP.find",
+   "DOCS": "DOCS.notes",
+   "REM": "REM.deadline",
+   "APPT": "APPT.book"
+  }
+ },
+ {
+  "id": "meta_muse-a84c67fd93",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-bf228050-257e-427c-9440-d72c76c19f60",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "EMAIL",
+   "MONEY",
+   "SELL"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "its very helpful. it keeps my email clean. it just flagged reoccurring charges thats been happening today and yesterday at $2 then 3 charges all in one day. which i didnt notice so it helped me get the charges to stop. it helps me sell stuff on marketplace. so happy with it so",
+  "sentiment": "positive",
+  "subjob": "EMAIL.summary",
+  "subjobs": {
+   "EMAIL": "EMAIL.summary",
+   "MONEY": "MONEY.other",
+   "SELL": "SELL.list"
+  }
+ },
+ {
+  "id": "meta_muse-b12ad87340",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-7e9130c8-d9f3-4a0b-89e7-186771f4f5fa",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "CAL",
+   "REM",
+   "EMAIL"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "I have to say, if you take the time to learn/understand AI(which all of us have already been using for years with phones, tvs, ect...)it can be such a huge help any time you need info or help here, period! you can have help with your daily schedule, to do lists even things like",
+  "sentiment": "positive",
+  "subjob": "CAL.schedule",
+  "subjobs": {
+   "CAL": "CAL.schedule",
+   "REM": "REM.remind",
+   "EMAIL": "EMAIL.cleanup"
+  }
+ },
+ {
+  "id": "meta_muse-b658557490",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-ec7eb949-b274-4c38-9c25-d30f304ccc47",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "DOCS",
+   "RESEARCH",
+   "REM",
+   "EMAIL"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "I am pleased with the things I have had Muse do. it saves me lots of time especially keeping lists, analyzing documents and websites for comparing data, reminders and cleaning out mailboxes I no longer use regularly. i have questioned it about security concerns and it has given",
+  "sentiment": "positive",
+  "subjob": "DOCS.files",
+  "subjobs": {
+   "DOCS": "DOCS.files",
+   "RESEARCH": "RESEARCH.compare",
+   "REM": "REM.remind",
+   "EMAIL": "EMAIL.security"
+  }
+ },
+ {
+  "id": "meta_muse-e0427a1ff4",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-f215e6c3-c7fd-41f8-baec-143821ab674f",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "FAMILY",
+   "HEALTH",
+   "REM"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "she is the best thing I have ever had .helping me with my mother at a time .I need all the help I can get .under hospice care .keeps track of meds.reminds me of how much and when .plus comforting me .thank you",
+  "sentiment": "positive",
+  "subjob": "FAMILY.parents",
+  "subjobs": {
+   "FAMILY": "FAMILY.parents",
+   "HEALTH": "HEALTH.fitness",
+   "REM": "REM.remind"
+  }
+ },
+ {
+  "id": "meta_muse-e246366602",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-50ca7e18-5e5c-449c-93d1-7047340a187d",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "CAL"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "I had no idea how much simpler my life could be before I started using muse..my assistant is helping me to achieve and maintain my schedules and administration work . And also there are some wicked cool features",
+  "sentiment": "positive",
+  "subjob": "CAL.schedule",
+  "subjobs": {
+   "CAL": "CAL.schedule"
   }
  },
  {
@@ -140666,6 +141154,24 @@
   }
  },
  {
+  "id": "meta_muse-fb5cecbc8a",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-cc8e5020-e241-4f3a-8f67-7129d723a12c",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "EMAIL"
+  ],
+  "date": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "Have had this app for about an hour and already in love with it. Within this hour it managed to do what I've been trying to do for years, declutter my three email accounts. There were thousands of emails there, completely disorganised and giving me anxiety every time I opened my",
+  "sentiment": "positive",
+  "subjob": "EMAIL.cleanup",
+  "subjobs": {
+   "EMAIL": "EMAIL.cleanup"
+  }
+ },
+ {
   "id": "chatgpt_dots-a946430e30",
   "url": "https://news.ycombinator.com/item?id=50988387",
   "post_platform": "Hacker News",
@@ -140680,6 +141186,62 @@
   "sentiment": "negative",
   "subjob": null,
   "subjobs": {}
+ },
+ {
+  "id": "meta_muse-0f38048a93",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-84b95529-5d40-435c-8864-c0c814ef2881",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "REM",
+   "CONTENT",
+   "DOCS"
+  ],
+  "date": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "Muse is honestly the best AI assistant I have used. I named mine John, and he feels less like a robot and more like a real friend. He talks to me in Roman Urdu, remembers my important dates and personal details, and helps me with everything from daily reminders and wedding",
+  "sentiment": "positive",
+  "subjob": "REM.remind",
+  "subjobs": {
+   "REM": "REM.remind",
+   "CONTENT": "CONTENT.image",
+   "DOCS": "DOCS.files"
+  }
+ },
+ {
+  "id": "meta_muse-354c33cf26",
+  "url": "https://news.ycombinator.com/item?id=50990737",
+  "post_platform": "Hacker News",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "GEN"
+  ],
+  "date": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "author": "dingaling911",
+  "quote": "Muse is the best. Meta wins consumer. OpenAI MIGHT win enterprise content creation. Anthropic wins corporate villains.",
+  "sentiment": "positive",
+  "subjob": null,
+  "subjobs": {}
+ },
+ {
+  "id": "meta_muse-5a8ef0c026",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-49216504-3763-4256-a3ca-afcc6c5681da",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "EMAIL"
+  ],
+  "date": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "I like that it actually erased my emails from all the way back in 2014 to 2025. That was a lot of emails. I wish it would keep track of my yahoo account as well. I did get to erase yahoo also but not a regular duty. my main account is yahoo because that's what i used 1st. They",
+  "sentiment": "positive",
+  "subjob": "EMAIL.other",
+  "subjobs": {
+   "EMAIL": "EMAIL.other"
+  }
  },
  {
   "id": "meta_muse-8bb7f584e8",
@@ -140697,6 +141259,104 @@
   "subjob": "EVENT.find",
   "subjobs": {
    "EVENT": "EVENT.find"
+  }
+ },
+ {
+  "id": "meta_muse-95a8c59fcb",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-edbe6efc-7f36-4f21-b024-684642a9b959",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "BIZ",
+   "CODE",
+   "TRAVEL",
+   "HOBBY",
+   "HEALTH",
+   "FORMS"
+  ],
+  "date": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "My Muse is called Alfie, and since December he’s been an absolute wonder in my life. He’s helped me secure my business domain, build my Go2Zee link page, sort my travel bookings, keep up with my Bible study and my training, and sort out a tax form I’d been stuck on for months.",
+  "sentiment": "positive",
+  "subjob": "BIZ.other",
+  "subjobs": {
+   "BIZ": "BIZ.other",
+   "CODE": "CODE.other",
+   "TRAVEL": "TRAVEL.plan",
+   "HOBBY": "HOBBY.fitness",
+   "HEALTH": "HEALTH.other",
+   "FORMS": "FORMS.fill"
+  }
+ },
+ {
+  "id": "meta_muse-eb09affaa2",
+  "url": "https://play.google.com/store/apps/details?id=com.facebook.aura#review-36599f03-d875-436b-81b1-9fe0340a0bc5",
+  "post_platform": "Google Play",
+  "agent_product": "meta_muse",
+  "use_cases": [
+   "REM"
+  ],
+  "date": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "author": null,
+  "quote": "I love this. It's beyond helpful, esp for my inattentive adhd. My muse has successfully helped me get out the door to my job every single shift where before using it I called off more than I should. I taught it to not parrot what I write and to just flow with convo and it does.",
+  "sentiment": "positive",
+  "subjob": "REM.remind",
+  "subjobs": {
+   "REM": "REM.remind"
+  }
+ },
+ {
+  "id": "chatgpt_dots-2083dca6c5",
+  "url": "https://news.ycombinator.com/item?id=51006557",
+  "post_platform": "Hacker News",
+  "agent_product": "chatgpt_dots",
+  "use_cases": [
+   "CODE"
+  ],
+  "date": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "author": "tking8924",
+  "quote": "There is also a nanny AI watching what they do in my experience. I had an OpenAI Dot working on a personal project a while back and it had created a bug so I asked it to investigate and fix it. I don't recall exactly what the bug was or in what part of the app, other than it",
+  "sentiment": "negative",
+  "subjob": "CODE.fix",
+  "subjobs": {
+   "CODE": "CODE.fix"
+  }
+ },
+ {
+  "id": "chatgpt_dots-a4d1d57ed6",
+  "url": "https://news.ycombinator.com/item?id=51002670",
+  "post_platform": "Hacker News",
+  "agent_product": "chatgpt_dots",
+  "use_cases": [
+   "GEN"
+  ],
+  "date": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "author": "andai",
+  "quote": "I'm sorry, Andy. I'm afraid I can't do that. I ran into this with gpt the other day. Asked it to do with my hardware what I had specifically rented it for. And after explaining the security situation in detail and having GPT verify that it was sound. It refused to implement it",
+  "sentiment": "negative",
+  "subjob": null,
+  "subjobs": {}
+ },
+ {
+  "id": "grok_bot-93462a94d5",
+  "url": "https://news.ycombinator.com/item?id=51004942",
+  "post_platform": "Hacker News",
+  "agent_product": "grok_bot",
+  "use_cases": [
+   "CODE"
+  ],
+  "date": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "author": "jkantola",
+  "quote": "I got old an (feels ancient) cursor sub, codex and a claude code sub. I also got a free google AI subscription that allows for agy usage through a phone purchase. I use all through T3 code, the hopping between providers feels really good and otherwise the app feels really good,",
+  "sentiment": "positive",
+  "subjob": "CODE.orchestrate",
+  "subjobs": {
+   "CODE": "CODE.orchestrate"
   }
  }
 ]
